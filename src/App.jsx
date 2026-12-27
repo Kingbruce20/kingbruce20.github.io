@@ -33,12 +33,20 @@ const projects = [
     demo: 'https://kingbruce20.github.io/budget-expense-analytics/',
     source: 'https://github.com/Kingbruce20/budget-expense-analytics'
   },
-  {
+   {
     category: 'Machine Learning',
-    title: 'Movie Recommendation System',
+    title: 'CineMatch — Movie Recommendation System',
     description:
-      'A personalized recommendation system that uses movie datasets and viewing preferences to generate relevant movie suggestions.',
-    technologies: ['Python', 'Scikit-learn', 'Machine Learning']
+      'My first machine learning project: an interactive movie recommendation system using TF-IDF, cosine similarity, and TMDB API integration. Tested with 3,000 movies, with personalized recommendations, movie posters, and audience ratings. The public demo includes 48 curated movies.',
+    technologies: [
+      'Python',
+      'Pandas',
+      'Scikit-learn',
+      'Machine Learning',
+      'TMDB API'
+    ],
+    demo: 'https://kingbruce20.github.io/movie-recommendation-system/',
+    source: 'https://github.com/Kingbruce20/movie-recommendation-system'
   },
   {
     category: 'Software Development',
