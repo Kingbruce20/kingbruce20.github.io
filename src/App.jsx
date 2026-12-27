@@ -49,12 +49,21 @@ const projects = [
     source: 'https://github.com/Kingbruce20/movie-recommendation-system'
   },
   {
-    category: 'Software Development',
-    title: 'Peer-to-Peer Loan Management Application',
-    description:
-      'A collaborative application supporting loan management and payment tracking, with contributions to data handling and graphical user interface development.',
-    technologies: ['Java', 'JavaFX', 'GUI Development']
-  }
+  category: 'Software Development',
+  title: 'Bosea App — Peer-to-Peer Loan Management',
+  description:
+    'An educational loan management application featuring loan creation, repayment tracking, interactive charts, status filtering, and persistent SQLite storage. Includes a JavaFX desktop application and an interactive browser demo using fictional data.',
+  technologies: [
+    'Java',
+    'JavaFX',
+    'SQLite',
+    'Maven',
+    'JavaScript',
+    'GUI Development'
+  ],
+  demo: 'https://kingbruce20.github.io/bosea-app/',
+  source: 'https://github.com/Kingbruce20/bosea-app'
+}
 ]
 
 const experience = [
